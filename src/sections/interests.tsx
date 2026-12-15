@@ -38,7 +38,7 @@ export const interestsSection = {
 		EN: 'My Interests',
 		FR: 'Autres Expériences',
 	},
-	order: 5,
+	order: 4,
 	content: {
 		EN: <EntryList entries={interestsEntriesEN} />,
 		FR: <EntryList entries={interestsEntriesFR} />,
