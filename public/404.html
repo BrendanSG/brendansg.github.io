@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<link rel="icon" type="image/jpeg" href="/favicon.jpg" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta http-equiv="refresh" content="5; url=/">
+		<title>Brendan Saint Germes - 404</title>
+
+        <meta name="author" content="Brendan Saint Germes">
+		<meta name="description" content="Brendan Saint Germes, INSA Toulouse engineering student, IT & Networks">
+		<!-- Open Graph (Facebook) -->
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content="https://brendansg.github.io/" />
+		<meta property="og:title" content="Brendan Saint Germes's Portfolio" />
+		<meta property="og:site_name" content="Brendan Saint Germes" />
+		<meta property="og:description" content="Brendan Saint Germes, INSA Toulouse engineering student, IT & Networks" />
+		<meta property="og:image" content="https://brendansg.github.io/assets/bsg.jpg" />
+		<meta property="og:image:alt" content="Brendan Saint Germes's profile picture" />
+		<meta property="og:image:width" content="500" />
+		<meta property="og:image:height" content="500" />
+		<!-- Twitter cards -->
+		<meta name="twitter:card" content="summary" />
+		<meta name="twitter:title" content="Brendan Saint Germes's Portfolio" />
+		<meta name="twitter:description" content="Brendan Saint Germes, INSA Toulouse engineering student, IT & Networks" />
+		<meta name="twitter:image" content="https://brendansg.github.io/assets/bsg.jpg" />
+		<meta name="twitter:image:alt" content="Brendan Saint Germes's profile picture" />
+        
+        <!-- Inline style because this page is outside of Vite app -->
+        <style>
+            /* from index.css */
+            @font-face {
+                font-family: Questrial;
+                src: url('/assets/questrial.ttf');
+            }
+
+            html,
+            body {
+                margin: 0;
+                min-height: 100vh;
+                min-height: 100dvh;
+                scrollbar-gutter: stable;
+                scroll-behavior: smooth;
+
+                --bg: #2a2a2a;
+                --content: white;
+                --primary: #a50000;
+                --secondary: #ff6b6b;
+                --gray: #767676;
+
+                background: var(--bg);
+                color: var(--content);
+
+                font-family: Questrial;
+            }
+            h1 {
+                font-size: 2.25rem;
+            }
+            h2 {
+                font-size: 1.75rem;
+            }
+            h3,
+            p {
+                font-size: 1.25rem;
+            }
+            a {
+                color: var(--primary);
+            }
+            a:hover {
+                color: var(--secondary);
+            }
+            .txt-primary {
+                color: var(--primary);
+            }
+            .txt-secondary {
+                color: var(--secondary);
+            }
+            .txt-bold {
+                font-weight: bold;
+            }
+
+            /* 404.html custom */
+            html,
+            body {
+                overflow: hidden;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                margin: 5rem 1rem;
+                min-height: 70dvh
+            }
+            h1,
+            h2,
+            p {
+                margin: 0.5rem;
+            }
+            p {
+                text-align: center;
+            }
+            hr {
+                width: 75dvw;
+            }
+            p#credits {
+                margin-top: auto;
+            }
+        </style>
+	</head>
+	<body>
+        <h1 class="txt-primary">Error 404</h1>
+        <h2>Page not found</h2>
+
+        <hr />
+        
+        <p id="desc">
+            This portfolio only has the main page, so you are trying to reach something that doesn't exist.
+        </p>
+        
+        <hr />
+
+        <p id="redirect">
+            You will be redirected in 5 seconds...
+            <br>
+            If it doesn't work, <a href="/">click this link</a>.
+        </p>
+
+        <p id="credits" class="txt-secondary">
+            Brendan Saint Germes
+        </p>
+    </body>
+</html>
